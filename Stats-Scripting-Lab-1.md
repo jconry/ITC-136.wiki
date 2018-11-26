@@ -3,5 +3,5 @@
 -The redrose.jpeg file must be placed in /home/jencon/Desktop/redrose.jpeg and doesn't need to be executable.
 
 [stats.desktop](https://github.com/jconry/ITC-136/blob/master/stats.desktop)
-[jpeg](https://github.com/jconry/ITC-136/blob/master/redrose.jpeg)
+[redrose.jpg](https://github.com/jconry/ITC-136/blob/master/redrose.jpeg)
 [stats.sh](https://github.com/jconry/ITC-136/blob/master/stats.sh)
