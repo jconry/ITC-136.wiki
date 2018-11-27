@@ -52,8 +52,8 @@ _sudo chmod +x /usr/local/bin/stats_
 Add Stats file and Desktop Icon from Ubuntu to your GitHub (open GitHub in Firefox in Ubuntu, then upload files by dragging and dropping those 2 files in. You can also do git push, etc, but I don’t remember how to do that.)
 
 
--The stats.desktop file must be placed in /usr/local/bin/stats and be executable.
--The redrose.jpeg file must be placed in /home/jencon/Desktop/redrose.jpeg and doesn't need to be executable.
+* The stats.desktop file must be placed in /usr/local/bin/stats and be executable.
+* The redrose.jpeg file must be placed in /home/jencon/Desktop/redrose.jpeg and doesn't need to be executable.
 
 [stats.desktop](https://github.com/jconry/ITC-136/blob/master/stats.desktop)
 [redrose.jpg](https://github.com/jconry/ITC-136/blob/master/redrose.jpeg)
